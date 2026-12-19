@@ -57,7 +57,7 @@ Today I'm a .NET Full Stack Lead Developer at **Numentica Consulting Group**, an
 
 | Period | Company | Role and key work |
 |---|---|---|
-| 2026 – now | Numentica Consulting Group | .NET Full Stack Lead Developer on Experian's I-9 employment eligibility platform (ASP.NET MVC, SQL Server, Hangfire, Azure DevOps) |
+| 2026 – now | Numentica Consulting Group | .NET Full Stack Lead Developer on Experian's Project Resolve (ASP.NET MVC, SQL Server, Hangfire, Azure DevOps) and KPFF's Revenue Recognition requirements |
 | 2023 – 2026 | Apexon | Technical lead, team of 5, on Knipper's pharma distribution platform (.NET 6/8, Angular, Dapper, Cosmos DB, Azure) |
 | 2017 – 2023 | OSI Digital | Technical lead, teams of up to 15, on healthcare claims platforms (.NET 6, React, Azure Functions, HIPAA, EDI 837) |
 | 2014 – 2017 | Winwire Technologies | Senior Software Engineer (SharePoint, Office 365, ASP.NET) |
@@ -76,7 +76,7 @@ Microsoft **AZ-900** Azure Fundamentals · Microsoft **70-488** and **70-489** S
 
 ### Domains
 
-Healthcare claims (HIPAA, EDI 837) · Insurance & benefits · Pharma distribution · Employment eligibility (I-9) · Revenue recognition
+Healthcare claims (HIPAA, EDI 837) · Insurance & benefits · Pharma distribution · Revenue recognition
 
 ---
 
