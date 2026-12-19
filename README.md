@@ -2,7 +2,7 @@
 
 # Vangala Suryanarayana
 
-**Senior .NET Technical Lead · Full Stack & Azure · AI-Enabled Engineering**
+**.NET Technical Lead · Full Stack & Azure · AI-Enabled Engineering**
 
 M.Tech, IIT Roorkee · 16+ years · Hyderabad, India
 
