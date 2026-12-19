@@ -1,6 +1,6 @@
 # Hi, I'm Suryanarayana Vangala 👋
 
-**Senior .NET Technical Lead | Full Stack & Azure | AI-Enabled Engineering**<br>
+**.NET Technical Lead | Full Stack & Azure | AI-Enabled Engineering**<br>
 M.Tech, IIT Roorkee · 16+ years · Hyderabad, India
 
 I build, modernise and support enterprise .NET applications for healthcare, insurance, pharmaceutical distribution and compliance clients. I've led Agile teams of up to 15 developers, owning solution design, database performance and CI/CD delivery for systems handling millions of records, including HIPAA and EDI 837 claims processing.
